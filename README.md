@@ -4,8 +4,6 @@ A full-stack, zero-click SaaS platform for print shops. Walk-in customers upload
 
 ## 📸 Project Screenshots
 
-*(Replace these placeholder links with actual images once you take your final screenshots)*
-
 ![Shopkeeper Dashboard & Live Queue Analytics](screenshots/shop-dashboard.png)
 *Shopkeeper Dashboard featuring Live Queue, Revenue Analytics, and Rate Card Editor.*
 
