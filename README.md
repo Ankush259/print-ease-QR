@@ -4,8 +4,10 @@ A full-stack, zero-click SaaS platform for print shops. Walk-in customers upload
 
 ## 📸 Project Screenshots
 
-![Shopkeeper Dashboard & Live Queue Analytics](screenshots/shop-dashboard.png)
+![Shopkeeper Dashboard & Live Queue Analytics](screenshots/queue_shopdasboard.png)   
 *Shopkeeper Dashboard featuring Live Queue, Revenue Analytics, and Rate Card Editor.*
+
+![Shopkeeper Dashboard & Wiped Analytics](screenshots/wiped-dashboard.png)
 
 ![Customer Mobile Portal Checkout](screenshots/customer-portal.png)
 *Customer Scan-to-Print Portal with live pricing and Razorpay integration.*
