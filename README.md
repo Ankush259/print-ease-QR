@@ -4,6 +4,9 @@ A full-stack, zero-click SaaS platform for print shops. Walk-in customers upload
 
 ## 📸 Project Screenshots
 
+![Shop Registration using email, UPI Id and cost's](screenshots/shop-registration.png)   
+*Shop Registration using email, UPI Id and cost's.*
+
 ![Shopkeeper Dashboard & Live Queue Analytics](screenshots/queue_shopdasboard.png)   
 *Shopkeeper Dashboard featuring Live Queue, Revenue Analytics, and Rate Card Editor.*
 
